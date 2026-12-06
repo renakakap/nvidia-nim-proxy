@@ -48,6 +48,7 @@ const MODEL_MAPPING = {
   'deepseek-v4-pro':    'deepseek-ai/deepseek-v4.1-flash',
   'deepseek-v4-pro-0813': 'deepseek-ai/deepseek-v4.1-flash',
   'deepseek-flash':     'deepseek-ai/deepseek-v4.1-flash',    // 552B MoE / 8B active, 1M ctx, multimodal
+  'deepseek-v3.2':      'deepseek-ai/deepseek-v3.2',   // <- baru
   'gpt-4':              'z-ai/glm-5.3',
 
   // --- Moonshot Kimi ---
@@ -177,6 +178,7 @@ function stripUserBreakout(text) {
 const THINKING_MODELS = [
   'deepseek-ai/deepseek-v4-pro-0813',
   'deepseek-ai/deepseek-v4.1-flash',
+  'deepseek-ai/deepseek-v3.2',
   'moonshotai/kimi-k3',
   'moonshotai/kimi-k2.6',
   'z-ai/glm-5.3',
