@@ -56,6 +56,7 @@ const MODEL_MAPPING = {
   'kimi':               'moonshotai/kimi-k3',
   'kimi-k2.6':          'moonshotai/kimi-k2.6',               // 262K ctx, more reliable than K3
   'claude-3-opus':      'moonshotai/kimi-k3',
+  'kimi-k3.1-pro':      'moonshotai/kimi-k3.1-pro',
 
   // --- GLM (Z.ai) ---
   'glm-5.3':            'z-ai/glm-5.3',                       // 1M ctx, #2 open model on AA index
